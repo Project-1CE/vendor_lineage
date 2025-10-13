@@ -5,25 +5,23 @@ device_repos=(
   # common repos in cheetah
 )
 
-readonly fbpk_version="v2"
-
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="UP1A.231105.003"
+readonly build_id="BP2A.250805.005"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly prev_aosp_tag="android-14.0.0_r1"
-readonly aosp_tag="android-14.0.0_r14"
+readonly prev_aosp_tag="aml_tz6_351400020"
+readonly aosp_tag="unknown"
 
-readonly build_number="11010452"
+readonly build_number="13691446"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/panther-up1a.231105.003-factory-1f4e21fc.zip"
-readonly image_sha256="1f4e21fcd5cb253d014f158bb56dc86ca4a83bafca3f57d76a38a660faa4dea8"
+readonly image_url="https://dl.google.com/dl/android/aosp/panther-bp2a.250805.005-factory-67cd47b6.zip"
+readonly image_sha256="67cd47b69f9213c78f943d4d9828b6f5c9c7676667318630201c72dfed33f956"
 
-readonly flash_url="https://flash.android.com/build/11010452?target=panther-user&signed"
+readonly flash_url="https://flash.android.com/build/13691446?target=panther-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/panther-ota-up1a.231105.003-935105ec.zip"
-readonly ota_sha256="935105ec48561dc71f56283dc85cea8420fddd0c12c7248c28ab4c2670344903"
+readonly ota_url="https://dl.google.com/dl/android/aosp/panther-ota-bp2a.250805.005-5e020167.zip"
+readonly ota_sha256="5e02016780db7934b39b68a0983ec4c146c817a37258287f60dde8b4e1707953"
 
-readonly security_patch="2023-11-01"
+readonly security_patch="unknown"

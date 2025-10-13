@@ -6,25 +6,23 @@ device_repos=(
   device/google/pantah
 )
 
-readonly fbpk_version="v2"
-
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="UP1A.231105.003"
+readonly build_id="BP2A.250805.005"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly prev_aosp_tag="android-14.0.0_r1"
-readonly aosp_tag="android-14.0.0_r14"
+readonly prev_aosp_tag="aml_tz6_351400020"
+readonly aosp_tag="unknown"
 
-readonly build_number="11010452"
+readonly build_number="13691446"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/cheetah-up1a.231105.003-factory-c7f94298.zip"
-readonly image_sha256="c7f94298b8d6984d31de792da1952d27b15e435a3dbdd7f0572e1b04172aa885"
+readonly image_url="https://dl.google.com/dl/android/aosp/cheetah-bp2a.250805.005-factory-a98257b0.zip"
+readonly image_sha256="a98257b003ae7f9751acaea25e2103f7d6d08ba2fa0f4d4e719c01cd4e2a40c8"
 
-readonly flash_url="https://flash.android.com/build/11010452?target=cheetah-user&signed"
+readonly flash_url="https://flash.android.com/build/13691446?target=cheetah-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/cheetah-ota-up1a.231105.003-78a931aa.zip"
-readonly ota_sha256="78a931aa8b83cefa13ea2bba17ee5762d1a41a47d4a968a35cfe77edad57d455"
+readonly ota_url="https://dl.google.com/dl/android/aosp/cheetah-ota-bp2a.250805.005-170f1b3d.zip"
+readonly ota_sha256="170f1b3df04c6cc54fc06f2aa861be2094757764f7d3d1a8bbc024641e01a830"
 
-readonly security_patch="2023-11-01"
+readonly security_patch="unknown"

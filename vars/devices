@@ -1,6 +1,14 @@
 # All supported devices
 # Usage: ${devices[@]}
 readonly devices=(
+  tegu
+  comet
+  komodo
+  caiman
+  tokay
+  akita
+  husky
+  shiba
   felix
   tangorpro
   lynx
@@ -9,8 +17,4 @@ readonly devices=(
   bluejay
   raven
   oriole
-  barbet
-  redfin
-  bramble
-  sunfish
 )
